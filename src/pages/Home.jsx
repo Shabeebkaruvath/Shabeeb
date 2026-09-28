@@ -2,18 +2,59 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import profileImage from '../assets/photo.png';
 
-function Clock() {
+function LocalTime() {
   const [time, setTime] = useState(new Date());
-  
+
   useEffect(() => {
     const t = setInterval(() => setTime(new Date()), 1000);
     return () => clearInterval(t);
   }, []);
 
   return (
-    <span className="text-[11px] font-bold text-[#5A6E6A] tracking-widest bg-[#E2E2E0] border border-[#D5D5D3] px-2.5 py-1 rounded-md">
-      {time.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit' })} IST
+    <span className="tabular-nums">
+      {time.toLocaleTimeString('en-GB', {
+        hour: '2-digit',
+        minute: '2-digit',
+        timeZone: 'Asia/Kolkata',
+      })}{' '}
+      IST
     </span>
+  );
+}
+
+const FACTS = [
+  { value: '2+ years', label: 'Building websites with React' },
+  { value: 'M.Sc.', label: 'Studying Machine Learning' },
+  { value: 'Kerala, India', label: 'Working remotely or locally' },
+  { value: 'Open', label: 'Happy to hear about new work' },
+];
+
+const WHAT_I_DO = [
+  {
+    title: 'Web development',
+    text: 'I build fast, responsive websites and web apps that work well on phones and desktops.',
+  },
+  {
+    title: 'Machine learning',
+    text: 'I study and build models such as neural networks and image recognition, and connect them to real interfaces.',
+  },
+];
+
+const SKILLS = [
+  { group: 'Web', items: ['React', 'JavaScript', 'Tailwind CSS', 'Vite', 'PWA'] },
+  { group: 'Machine learning', items: ['Python', 'Neural networks', 'OpenCV', 'Fuzzy logic'] },
+  { group: 'Tools', items: ['Git'] },
+];
+
+const focusRing =
+  'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF4F00]';
+
+function Row({ title, children }) {
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-5 py-10 border-t border-[#D5D5D3]">
+      <h2 className="md:col-span-3 text-xl font-semibold text-[#1C1C1A]">{title}</h2>
+      <div className="md:col-span-9">{children}</div>
+    </div>
   );
 }
 
@@ -21,122 +62,162 @@ export default function Home() {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <section className="min-h-screen bg-[#F4F4F3] text-[#1C1C1A] font-mono flex flex-col selection:bg-[#FF4F00] selection:text-white pb-20 md:pb-0">
-      
-       
-
-      {/* ── CENTRAL CHASSIS MODULE ── */}
-      <div className="flex-1 flex flex-col max-w-5xl mx-auto w-full px-4 md:px-8 box-border mt-6 md:mt-12">
-        
-        {/* HERO INTERFACE GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pb-10 border-b border-[#D5D5D3] items-start">
+    <section className="min-h-screen bg-[#F4F4F3] text-[#1C1C1A] font-sans selection:bg-[#FF4F00] selection:text-white pb-20 md:pb-0">
+      {/* ── HERO (Editorial Split-Panel with Inline Floating Portrait Card) ── */}
+      <div className="bg-[#1C1C1A] text-[#F4F4F3] border-b border-[#3A3A36]">
+        <div className="max-w-6xl mx-auto px-5 md:px-10 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* LEFT CHASSIS ELEMENT — Primary Data Bank */}
-          <div className="md:col-span-8 space-y-6">
-            <div className="text-[10px] tracking-widest text-[#7E7E7A] font-bold bg-[#E2E2E0] inline-block px-2.5 py-1 rounded border border-[#D5D5D3]">
-              MDL: SK-001 // REACT_ENGINE // ML_ARCH
+          {/* Left Column: Intro Copy */}
+          <div className="lg:col-span-7 space-y-6">
+            <p className="inline-flex items-center gap-2 text-sm text-[#E2E2E0] border border-[#3A3A36] rounded-full px-3 py-1 font-mono">
+              <span className="w-2 h-2 rounded-full bg-[#3DD68C]" aria-hidden="true" />
+              Open to new opportunities
+            </p>
+
+            <div>
+              <p className="text-base sm:text-lg text-[#B5B5B0] mb-2 font-mono">Hi, I’m</p>
+              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight leading-[0.95]">
+                 Shabeeb <span className="text-[#FF4F00]">Karuvath</span>
+              </h1>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-normal font-sans tracking-tighter text-[#FF4F00] leading-[0.9]">
-              SHABEEB<br />
-              <span className="text-[#000000]">KARUVATH</span>
-            </h1>
-
-            <div className="text-xs sm:text-sm leading-relaxed text-[#4D4D4A] max-w-xl border-l-2 border-[#1C1C1A] pl-4 space-y-1">
-              <div>REACTJS_DEV // 2_YRS_HANDS_ON_EXPERIENCE</div>
-              <div>M.SC_MACHINE_LEARNING_STUDENT // CORE</div>
-              <div>BUILDING SCALE ROUTED WEB ECOSYSTEMS</div>
-              <div>BRIDGING INTERFACE STATE + NEURAL MODEL ANALYSIS</div>
+            <div className="space-y-3 max-w-xl">
+              <p className="text-lg sm:text-xl leading-snug">
+                React developer with 2+ years of experience, currently studying for an M.Sc. in
+                Machine Learning.
+              </p>
+              <p className="text-base text-[#B5B5B0] leading-relaxed">
+                I build websites people enjoy using, and I’m learning how to add smart features to
+                them with machine learning.
+              </p>
             </div>
 
-            {/* Tactile Push-Button Interface */}
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 to="/projects"
-                className="text-[11px] tracking-widest font-bold px-6 py-3 bg-[#dcdcdc] text-white hover:bg-[#FF4F00] transition-colors duration-150 text-decoration-none shadow-sm rounded-lg flex items-center gap-2"
+                className={`text-base font-semibold px-6 py-3 rounded-lg bg-[#FF4F00] text-white hover:bg-[#E64700] transition-colors no-underline ${focusRing}`}
               >
-                EXECUTE_WORK <span className="text-[9px]">→</span>
+                View my projects
               </Link>
               <Link
                 to="/contact"
-                className="text-[11px] tracking-widest font-bold px-6 py-3 bg-transparent text-[#1C1C1A] border border-[#1C1C1A] hover:bg-[#FF4F00] hover:text-white transition-colors duration-150 text-decoration-none rounded-lg"
+                className={`text-base font-semibold px-6 py-3 rounded-lg border border-[#F4F4F3] text-[#F4F4F3] hover:bg-[#F4F4F3] hover:text-[#1C1C1A] transition-colors no-underline ${focusRing}`}
               >
-                COMPILE_MSG
+                Contact me
               </Link>
             </div>
+
+            
           </div>
 
-          {/* RIGHT CHASSIS ELEMENT — Viewfinder Optical Module */}
-          <div className="md:col-span-4 flex flex-col items-center md:items-end">
-            <div className="text-[9px] tracking-widest text-[#7E7E7A] font-bold mb-2 w-full max-w-[200px] text-left">
-              MONITOR // OPTICAL_01
-            </div>
-            
-            {/* Machined Frame Profile */}
-            <div className="border border-[#D5D5D3] bg-[#EBEBEA] rounded-xl p-2 shadow-inner w-full max-w-[216px]">
-              <div className="border border-[#1C1C1A] rounded-lg aspect-[5/6] overflow-hidden bg-[#F9F9F9] relative group">
+          {/* Right Column: Architectural Terminal Portrait Card */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="w-full max-w-[280px] sm:max-w-[320px] bg-[#22221F] border border-[#3A3A36] rounded-2xl p-3 shadow-2xl relative">
+              
+              {/* Top Card Telemetry Header */}
+              <div className="flex items-center justify-between pb-3 px-1 border-b border-[#3A3A36] mb-3 text-[9px] font-mono text-[#8E8E8A]">
+                <span>PORTRAIT_MATRIX</span>
+                <span className="text-[#3DD68C]">SYS_ONLINE</span>
+              </div>
+
+              {/* Image Container */}
+              <div className="aspect-[4/5] rounded-xl overflow-hidden bg-[#1C1C1A] border border-[#2E2E2A]">
                 {!imgError ? (
                   <img
                     src={profileImage}
-                    alt="Muhammed Shabeeb Karuvath"
+                    alt="Portrait of Muhammed Shabeeb Karuvath"
                     onError={() => setImgError(true)}
-                    className="w-full h-full object-cover grayscale contract-105 hover:grayscale-0 transition-all duration-300"
+                    className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center bg-[#DEEDE9] text-[#3A4E4A] text-2xl font-bold">
-                    M_S_K
+                  <div
+                    role="img"
+                    aria-label="Initials MSK"
+                    className="w-full h-full flex items-center justify-center bg-[#2A2A27] text-[#DEEDE9] text-4xl font-bold font-mono"
+                  >
+                    MSK
                   </div>
                 )}
-                
-                {/* Physical Frame Overlay Strip */}
-                <div className="absolute bottom-0 left-0 right-0 bg-[#1C1C1A]/85 backdrop-blur-xs text-[8px] tracking-widest text-white px-2.5 py-1.5 font-mono flex items-center justify-between">
-                  <span>SYS_READOUT</span>
-                  <span className="text-[#FF4F00]">KERALA // IN</span>
-                </div>
               </div>
-            </div>
-            
-            <div className="text-[9px] text-[#A1A19E] mt-2 tracking-widest w-full max-w-[200px] text-left">
-              ©2026 // ALL_RIGHTS_RESERVED
+
+              {/* Bottom Card Footer Stamp */}
+              <div className="pt-3 px-1 flex items-center justify-between text-[9px] font-mono text-[#8E8E8A]">
+                <span>DEV // ML_ENGINEER</span>
+                <span className="text-[#FF4F00]">ID: SK-001</span>
+              </div>
+
             </div>
           </div>
 
         </div>
+      </div>
 
-        {/* ── SEGMENTED ANALOG MATRIX READOUTS ── */}
-        <div className="grid grid-cols-2 md:grid-cols-4 border-l border-t border-[#D5D5D3] bg-[#EBEBEA]/40">
-          {[
-            { code: 'EXP', val: '2+',      sub: 'YRS_ACTIVE_DEV' },
-            { code: 'REPOS', val: 'SHIPPED', sub: 'WEB_AND_CORE'  },
-            { code: 'COMPUTE', val: 'M.SC', sub: 'MACH_LEARNING' },
-            { code: 'TELEMETRY', val: 'OPEN', sub: 'SYSTEM_QUERY' },
-          ].map(({ code, val, sub }) => (
-            <div key={code} className="border-r border-b border-[#D5D5D3] p-4 sm:p-5 flex flex-col justify-between min-h-[92px]">
-              <div className="text-[9px] font-bold tracking-widest text-[#7E7E7A]">
-                {code}
+      {/* ── CONTENT CONTAINER ── */}
+      <div className="max-w-6xl mx-auto px-5 md:px-10">
+        
+        <Row title="Quick facts">
+          <dl className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-6">
+            {FACTS.map(({ value, label }) => (
+              <div key={label} className="border-t-2 border-[#1C1C1A] pt-3">
+                <dt className="text-xl sm:text-2xl font-semibold">{value}</dt>
+                <dd className="text-sm text-[#4D4D4A] mt-1 leading-snug">{label}</dd>
               </div>
-              <div className="text-xl sm:text-2xl font-bold text-[#1C1C1A] tracking-wider leading-none my-2">
-                {val}
-              </div>
-              <div className="text-[9px] font-bold tracking-widest text-[#5A6E6A]">
-                {sub}
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </dl>
+        </Row>
 
-        {/* ── CORE TECH COMPONENT BELT (Continuous Ribbon Strip) ── */}
-        <div className="w-full overflow-x-auto scrollbar-none border-b border-[#D5D5D3] py-3 mt-6 mb-12">
-          <div className="flex gap-8 text-[10px] font-bold tracking-widest text-[#7E7E7A] whitespace-nowrap px-2">
-            {['REACT', 'JAVASCRIPT', 'TAILWIND_CSS', 'VITE_ENGINE', 'PYTHON_3', 'NEURAL_NETWORKS', 'OPENCV', 'FUZZY_LOGIC', 'GIT_CORE', 'PWA_ARCH'].map(tech => (
-              <span key={tech} className="flex items-center gap-2">
-                <span className="w-1 h-1 bg-[#FF4F00] rounded-full" />
-                {tech}
-              </span>
+        <Row title="What I do">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+            {WHAT_I_DO.map(({ title, text }) => (
+              <div key={title} className="border-l-2 border-[#FF4F00] pl-4">
+                <h3 className="text-lg font-semibold mb-1">{title}</h3>
+                <p className="text-base text-[#4D4D4A] leading-relaxed">{text}</p>
+              </div>
             ))}
           </div>
+        </Row>
+
+        <Row title="Skills and tools">
+          <div className="space-y-5">
+            {SKILLS.map(({ group, items }) => (
+              <div key={group} className="grid grid-cols-1 sm:grid-cols-4 gap-2 sm:gap-6 items-baseline">
+                <h3 className="text-sm font-semibold text-[#4D4D4A]">{group}</h3>
+                <ul className="sm:col-span-3 flex flex-wrap gap-2 list-none p-0 m-0">
+                  {items.map((item) => (
+                    <li
+                      key={item}
+                      className="text-sm px-3 py-1 rounded-full bg-[#E2E2E0] border border-[#D5D5D3] text-[#2E2E2C]"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Row>
+
+        {/* Closing call to action */}
+        <div className="border-t border-[#D5D5D3] py-12 grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-5 items-center">
+          <div className="md:col-span-9">
+            <h2 className="text-2xl font-semibold">Have a project or an opportunity in mind?</h2>
+            <p className="text-base text-[#4D4D4A] mt-1">
+              Send me a message and I’ll get back to you.
+            </p>
+          </div>
+          <div className="md:col-span-3 md:text-right">
+            <Link
+              to="/contact"
+              className={`inline-block text-base font-semibold px-6 py-3 rounded-lg bg-[#FF4F00] text-white hover:bg-[#E64700] transition-colors no-underline ${focusRing}`}
+            >
+              Contact me
+            </Link>
+          </div>
         </div>
 
+        <p className="text-xs text-[#5C5C58] pb-8 font-mono">
+          © 2026 Muhammed Shabeeb Karuvath. All rights reserved.
+        </p>
       </div>
     </section>
   );

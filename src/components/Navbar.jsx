@@ -2,10 +2,52 @@ import React, { useState, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 
 const links = [
-  { to: '/',         code: '01', label: 'HOME'     },
-  { to: '/about',    code: '02', label: 'ABOUT'    },
-  { to: '/projects', code: '03', label: 'PROJECTS' },
-  { to: '/contact',  code: '04', label: 'CONTACT'  },
+  { 
+    to: '/', 
+    code: '01', 
+    label: 'HOME',
+    icon: (
+      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect width="7" height="7" x="3" y="3" rx="1"/>
+        <rect width="7" height="7" x="14" y="3" rx="1"/>
+        <rect width="7" height="7" x="14" y="14" rx="1"/>
+        <rect width="7" height="7" x="3" y="14" rx="1"/>
+      </svg>
+    )
+  },
+  { 
+    to: '/about', 
+    code: '02', 
+    label: 'ABOUT',
+    icon: (
+      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+        <circle cx="12" cy="7" r="4"/>
+      </svg>
+    )
+  },
+  { 
+    to: '/projects', 
+    code: '03', 
+    label: 'PROJECTS',
+    icon: (
+      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <polyline points="16 18 22 12 16 6"/>
+        <polyline points="8 6 2 12 8 18"/>
+      </svg>
+    )
+  },
+  { 
+    to: '/contact', 
+    code: '04', 
+    label: 'CONTACT',
+    icon: (
+      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="m22 2-7 20-4-9-9-4Z"/>
+        <path d="M22 2 11 13"/>
+      </svg>
+    )
+  },
 ];
 
 export default function Navbar() {
@@ -32,7 +74,7 @@ export default function Navbar() {
             : 'bg-[#EBEBEA]'
         }`}
       >
-        <div className="max-w-5xl mx-auto px-4 md:px-8 flex items-stretch h-12">
+        <div className="max-w-6xl mx-auto px-5 md:px-10 flex items-stretch h-12">
 
           {/* Core Hardware Brand Node */}
           <NavLink
@@ -63,7 +105,6 @@ export default function Navbar() {
                     <span className={`text-[8px] transition-colors ${isActive ? 'text-[#FF4F00]' : 'text-[#7E7E7A]'}`}>
                       {code}
                     </span>
-                    {/* Explicitly forced white color string here via ternary */}
                     <span className={isActive ? 'text-white' : 'text-inherit'}>{label}</span>
                   </>
                 )}
@@ -85,18 +126,19 @@ export default function Navbar() {
         </div>
       </header>
 
-      {/* ── MOBILE FIXED REAR TACTILE BOX BAR ── */}
+      {/* ── MOBILE FIXED REAR TACTILE BOX BAR (ICON ONLY) ── */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 font-mono bg-[#EBEBEA]/95 backdrop-blur-lg border-t border-[#1C1C1A] flex items-stretch h-[calc(56px+env(safe-area-inset-bottom))] pb-[env(safe-area-inset-bottom)]">
-        {links.map(({ to, code, label }) => (
+        {links.map(({ to, code, icon, label }) => (
           <NavLink
             key={to}
             to={to}
             end={to === '/'}
+            aria-label={label}
             className={({ isActive }) => `
-              flex-1 flex flex-col items-center justify-center gap-0.5 border-r last:border-r-0 border-[#D5D5D3] text-decoration-none transition-all duration-100
+              flex-1 flex flex-col items-center justify-center gap-1 border-r last:border-r-0 border-[#D5D5D3] text-decoration-none transition-all duration-100
               ${isActive 
-                ? 'bg-[#1C1C1A] shadow-inner' 
-                : 'bg-transparent'
+                ? 'bg-[#1C1C1A] text-white shadow-inner' 
+                : 'bg-transparent text-[#5A6E6A]'
               }
             `}
           >
@@ -105,10 +147,9 @@ export default function Navbar() {
                 <span className={`text-[7px] font-bold tracking-widest ${isActive ? 'text-[#FF4F00]' : 'text-[#7E7E7A]'}`}>
                   {code}
                 </span>
-                {/* Forced absolute white toggle for small device viewing states */}
-                <span className={`text-[9px] font-bold tracking-widest ${isActive ? 'text-white' : 'text-[#5A6E6A]'}`}>
-                  {label}
-                </span>
+                <div className={`transition-transform duration-100 ${isActive ? 'scale-110 text-white' : 'text-[#5A6E6A]'}`}>
+                  {icon}
+                </div>
               </>
             )}
           </NavLink>

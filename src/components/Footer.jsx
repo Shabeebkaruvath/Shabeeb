@@ -40,12 +40,12 @@ export default function Footer() {
 
   return (
     <footer className="w-full bg-[#EBEBEA] border-t border-[#D5D5D3] font-mono text-[#1C1C1A] selection:bg-[#FF4F00] selection:text-white pb-4 md:pb-0">
-      <div className="max-w-5xl mx-auto px-4 md:px-8">
+      <div className="max-w-6xl mx-auto px-5 md:px-10">
         
         {/* INTERACTION CHASSIS MATRIX */}
         <div className="grid grid-cols-1 md:grid-cols-3 border-b border-[#D5D5D3] min-h-[56px] items-stretch text-[11px]">
           
-          {/* PANEL A: SYSTEM HARDWARE SPECS (Jony Ive Grid Alignment) */}
+          {/* PANEL A: SYSTEM HARDWARE SPECS */}
           <div className="flex items-center justify-center md:justify-start gap-5 py-4 md:py-0 md:pr-4 border-b md:border-b-0 md:border-r border-[#D5D5D3]">
             <div>
               <div className="text-[8px] font-bold tracking-widest text-[#7E7E7A] mb-0.5">BUILD</div>
@@ -58,7 +58,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* PANEL B: TACTILE PARAMETER I/O (Teenage Engineering Module Row) */}
+          {/* PANEL B: TACTILE PARAMETER I/O */}
           <div className="flex items-stretch justify-center bg-[#E2E2E0]/50">
             {socials.map(({ href, label, icon }) => (
               <a
@@ -67,7 +67,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="flex flex-col items-center justify-center gap-1.5 px-6 py-4 md:py-0 border-r last:border-r-0 border-[#D5D5D3] text-[#5A6E6A] hover:bg-[#1C1C1A] hover:text-[#FF4F00] transition-all duration-150 group"
+                className="flex flex-col items-center justify-center gap-1.5 px-6 py-4 md:py-0 border-r last:border-r-0 border-[#D5D5D3] text-[#5A6E6A] hover:bg-[#1C1C1A] hover:text-[#FF4F00] transition-all duration-150 group no-underline"
               >
                 <div className="transition-transform duration-100 group-hover:scale-105">
                   {icon}
@@ -95,11 +95,11 @@ export default function Footer() {
         {/* BOTTOM METRICS TAPE */}
         <div className="flex flex-col sm:flex-row items-center justify-between py-4 text-[9px] font-medium tracking-widest text-[#7E7E7A] gap-2 text-center sm:text-left">
           <span>
-            © {currentYear} SHABEEB KARUVATH // DIGITAL CONSOLE MATRIX
+            © {currentYear} MUHAMMED SHABEEB KARUVATH // DIGITAL CONSOLE MATRIX[cite: 1]
           </span>
           <span className="flex items-center gap-1.5 text-[#5A6E6A]">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-pulse" />
-            TRIVANDRUM, IN // STATUS: OPEN_TO_WORK
+            KERALA, IN // STATUS: OPEN_TO_WORK
           </span>
         </div>
 

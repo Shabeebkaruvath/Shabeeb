@@ -2,48 +2,77 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
     <!-- SEO -->
-    <title>Shabeeb — React Developer & ML Student</title>
-    <meta name="description" content="Shabeeb is a ReactJS developer with 2+ years of experience building clean, high-performance web applications, currently bridging front-end development with Machine Learning." />
-    <meta name="keywords" content="Shabeeb, React developer, frontend developer, machine learning, web development, portfolio" />
-    <meta name="author" content="Shabeeb Karuvath" />
+    <title>Shabeeb Karuvath — React Developer &amp; ML Student</title>
+    <meta
+      name="description"
+      content="Muhammed Shabeeb Karuvath is a React developer with 2+ years of experience building clean, fast web applications, currently pursuing an M.Sc. in Machine Learning."
+    />
+    <meta
+      name="keywords"
+      content="Shabeeb Karuvath, React developer, frontend developer, machine learning, web development, portfolio, PWA"
+    />
+    <meta name="author" content="Muhammed Shabeeb Karuvath" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Shabeeb — React Developer & ML Student" />
-    <meta property="og:description" content="ReactJS developer with 2+ years of experience. Currently bridging front-end and Machine Learning." />
+    <meta property="og:title" content="Shabeeb Karuvath — React Developer &amp; ML Student" />
+    <meta
+      property="og:description"
+      content="React developer with 2+ years of experience, currently bridging front-end engineering with Machine Learning."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/Shabeeb/pwa-512x512.png" />
 
-    <!-- PWA -->
-    <link rel="manifest" href="/Shabeeb/manifest.json" />
-    <meta name="theme-color" content="#0a0a0a" />
+    <!-- PWA & Icons (manifest is injected automatically by vite-plugin-pwa) -->
+    <meta name="theme-color" content="#FAF8FF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121318" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <link rel="apple-touch-icon" href="/Shabeeb/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Shabeeb" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" href="/Shabeeb/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/Shabeeb/apple-touch-icon.png" />
 
-    <!-- Fonts -->
+    <!-- Google Fonts: Material 3 Typography (Plus Jakarta Sans + Roboto + Roboto Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- GitHub Pages SPA redirect restore (harmless on Vercel) -->
+    <!-- Apply saved or system color scheme before first paint to avoid flash -->
     <script>
-      (function(l) {
-        if (l.search[1] === '/') {
-          var decoded = l.search.slice(1).split('&').map(function(s) {
-            return s.replace(/~and~/g, '&');
-          }).join('?');
-          window.history.replaceState(null, null,
-            l.pathname.slice(0, -1) + decoded + l.hash
-          );
-        }
-      }(window.location));
+      (function () {
+        try {
+          var stored = localStorage.getItem('sk-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
     </script>
-    <script type="module" crossorigin src="/Shabeeb/assets/index-DZAONC4g.js"></script>
-    <link rel="stylesheet" crossorigin href="/Shabeeb/assets/index-BBuyoCWj.css">
+
+    <!-- Single Page Apps for GitHub Pages (restore path redirected by 404.html) -->
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/Shabeeb/assets/index-Q4G42iUL.js"></script>
+    <link rel="stylesheet" crossorigin href="/Shabeeb/assets/index-CLu8OuQq.css">
   <link rel="manifest" href="/Shabeeb/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>

@@ -1,140 +1,173 @@
 import React from 'react';
-
-const details = [
-  { label: 'Name', value: 'Shabeeb Karuvath' },
-  { label: 'Age', value: '22' },
-  { label: 'Location', value: 'Kerala, India' },
-  { label: 'Role', value: 'Front-end developer' },
-  { label: 'Education', value: 'M.Sc. Machine Learning' },
-  { label: 'Status', value: 'Open to work' },
-  { label: 'Email', value: 'shabeebkaruvath@gmail.com', href: 'mailto:shabeebkaruvath@gmail.com' },
-];
-
-const stack = [
-  { group: 'Front-end', items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-  { group: 'Tools', items: ['Vite', 'Git', 'GitHub', 'Figma', 'VS Code'] },
-  { group: 'Machine learning', items: ['Python', 'Neural networks', 'Machine learning', 'OpenCV'] },
-];
-
-const timeline = [
-  { year: '2022', event: 'Started learning React and shipped my first project.' },
-  { year: '2023', event: 'Delivered 3 full-stack web projects as a freelancer.' },
-  { year: '2024', event: 'Started my M.Sc. in Machine Learning and researched fuzzy logic systems.' },
-  { year: '2025', event: 'Connected front-end state with AI and built version 2 of this portfolio.' },
-  { year: '2026', event: 'Working on MLOps pipelines and real-time PWA scheduling systems.' },
-];
-
-const focusRing =
-  'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF4F00]';
-
-/* Same grid as the Home page: label in the left 3 columns, content in the right 9. */
-function Row({ title, children }) {
-  return (
-    <div className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-5 py-10 border-t border-[#D5D5D3]">
-      <h2 className="md:col-span-3 text-xl font-semibold text-[#1C1C1A]">{title}</h2>
-      <div className="md:col-span-9">{children}</div>
-    </div>
-  );
-}
+import { Link } from 'react-router-dom';
+import {
+  ArrowRight,
+  MapPin,
+  GraduationCap,
+  Briefcase,
+  Mail,
+  Sparkles,
+  Calendar,
+} from 'lucide-react';
+import { PROFILE, DETAILS, SKILL_GROUPS, TIMELINE } from '../data/portfolio';
 
 export default function About() {
   return (
-    <section className="min-h-screen bg-[#F4F4F3] text-[#1C1C1A] font-sans selection:bg-[#FF4F00] selection:text-white pb-20 md:pb-0">
-      {/* ── PAGE HEADER (dark band) ── */}
-      <div className="bg-[#1C1C1A] text-[#F4F4F3]">
-        <div className="max-w-6xl mx-auto px-5 md:px-10 py-12 md:py-16">
-          <h1 className="text-4xl sm:text-6xl font-semibold tracking-tight leading-[0.95]">
-            About <span className="text-[#FF4F00]">me</span>
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-10 sm:space-y-14">
+      {/* ── M3 PAGE HEADER CARD ── */}
+      <section className="m3-enter rounded-[32px] bg-surface-container-low border border-outline-variant/50 p-6 sm:p-10 lg:p-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div className="space-y-3 max-w-2xl">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-medium">
+            <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>About me</span>
+          </span>
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-on-surface leading-[1.08]">
+            {PROFILE.name}
           </h1>
-          <p className="text-base sm:text-lg text-[#B5B5B0] mt-3">Shabeeb Karuvath</p>
+          <p className="text-base sm:text-lg text-on-surface-variant flex flex-wrap items-center gap-x-4 gap-y-2">
+            <span className="inline-flex items-center gap-1.5">
+              <Briefcase className="w-4 h-4 text-primary" aria-hidden="true" />
+              Front-end Developer
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <GraduationCap className="w-4 h-4 text-primary" aria-hidden="true" />
+              M.Sc. Machine Learning
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin className="w-4 h-4 text-primary" aria-hidden="true" />
+              {PROFILE.location}
+            </span>
+          </p>
         </div>
-      </div>
+        <Link
+          to="/contact"
+          className="m3-state m3-focus inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary text-sm font-medium shrink-0 no-underline"
+        >
+          <span>Contact me</span>
+          <ArrowRight className="w-4 h-4" aria-hidden="true" />
+        </Link>
+      </section>
 
-      <div className="max-w-6xl mx-auto px-5 md:px-10">
-        {/* Bio */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-5 py-10">
-          <h2 className="md:col-span-3 text-xl font-semibold">Hello</h2>
-          <div className="md:col-span-9 space-y-8">
-            <div className="space-y-4 text-base text-[#3D3D3A] leading-relaxed max-w-2xl">
-              <p>
-                Hello. I'm Shabeeb — a front-end engineer focused on building clean web interfaces with ReactJS. Over the past 2+ years, I've designed and shipped responsive, structured web applications, turning layout logic and application state into fast, crisp systems.
-              </p>
-              <p>
-                Proficient in React, custom JavaScript architecture, and utility frameworks like Tailwind CSS. I monitor performance footprints closely — optimizing everything from small micro-interactions to overall application compilation overhead.
-              </p>
-              <p>
-                Currently pursuing an M.Sc. in Machine Learning, actively bridging the gap between interface components and raw data compute arrays. Whether working inside standalone environments or collaborating across a team network, I bring focused execution and deep curiosity.
-              </p>
-              <p>
-                Open to engineering challenges and integration spaces. If you need clean execution paired with an eye for detailed product metrics, let's open a route.
-              </p>
+      {/* ── BIO & QUOTE ── */}
+      <section className="m3-enter m3-delay-1 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <article className="lg:col-span-8 rounded-[28px] bg-surface-container p-6 sm:p-8 space-y-4 text-sm sm:text-base text-on-surface-variant leading-relaxed">
+          <h2 className="text-2xl font-bold text-on-surface mb-2">Hello</h2>
+          <p>
+            I&apos;m Shabeeb — a front-end engineer focused on building clean, responsive web
+            interfaces with ReactJS. Over the past 2+ years, I&apos;ve designed and shipped
+            structured web applications, turning layout logic and application state into fast,
+            reliable experiences.
+          </p>
+          <p>
+            I work comfortably with React, modern JavaScript architecture, and utility frameworks
+            like Tailwind CSS. I pay close attention to performance footprints — optimizing
+            everything from subtle micro-interactions to bundle size and offline resilience.
+          </p>
+          <p>
+            Currently pursuing an M.Sc. in Machine Learning, I&apos;m actively bridging interface
+            engineering with data-driven intelligence. Whether working solo or collaborating across a
+            team, I bring thoughtful execution and deep curiosity.
+          </p>
+          <p>
+            I&apos;m open to engineering challenges and product collaborations. If you value clean
+            craft paired with curiosity about AI, let&apos;s connect.
+          </p>
+        </article>
+
+        <aside className="lg:col-span-4 rounded-[28px] bg-tertiary-container text-on-tertiary-container p-6 sm:p-8 flex flex-col justify-between gap-6">
+          <span className="text-xs font-semibold uppercase tracking-widest opacity-80">
+            Philosophy
+          </span>
+          <blockquote className="m-0 font-display text-xl sm:text-2xl font-semibold leading-snug">
+            &ldquo;Clean code, thoughtful interaction, and curiosity about AI. That&apos;s what I
+            bring to my work every single day.&rdquo;
+          </blockquote>
+          <span className="text-sm font-medium opacity-80">— {PROFILE.name}</span>
+        </aside>
+      </section>
+
+      {/* ── DETAILS GRID ── */}
+      <section className="m3-enter m3-delay-2 space-y-5">
+        <h2 className="text-2xl sm:text-3xl font-bold text-on-surface tracking-tight">
+          Details
+        </h2>
+        <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 m-0">
+          {DETAILS.map(({ label, value, href }) => (
+            <div
+              key={label}
+              className="rounded-[20px] bg-surface-container-low border border-outline-variant/50 p-5 space-y-1"
+            >
+              <dt className="text-xs font-medium text-on-surface-variant">{label}</dt>
+              <dd className="m-0 text-base font-semibold text-on-surface break-words">
+                {href ? (
+                  <a
+                    href={href}
+                    className="m3-focus inline-flex items-center gap-1.5 text-primary hover:underline underline-offset-4 rounded"
+                  >
+                    <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{value}</span>
+                  </a>
+                ) : (
+                  value
+                )}
+              </dd>
             </div>
+          ))}
+        </dl>
+      </section>
 
-            <blockquote className="max-w-2xl border-l-4 border-[#FF4F00] pl-5 py-1 m-0">
-              <p className="text-lg sm:text-xl font-semibold leading-snug">
-                Clean code, thoughtful interaction, and curiosity about AI. That's what I bring to my work every single day.
-              </p>
-            </blockquote>
-          </div>
+      {/* ── SKILLS ── */}
+      <section className="m3-enter m3-delay-2 rounded-[28px] bg-surface-container-low border border-outline-variant/50 p-6 sm:p-8 space-y-6">
+        <h2 className="text-2xl font-bold text-on-surface">Skills and tools</h2>
+        <div className="divide-y divide-outline-variant/40">
+          {SKILL_GROUPS.map(({ group, items }) => (
+            <div
+              key={group}
+              className="py-4 first:pt-0 last:pb-0 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-start sm:items-center"
+            >
+              <h3 className="sm:col-span-3 text-sm font-semibold text-on-surface-variant font-sans">
+                {group}
+              </h3>
+              <ul className="sm:col-span-9 flex flex-wrap gap-2 list-none p-0 m-0">
+                {items.map((item) => (
+                  <li
+                    key={item}
+                    className="px-3.5 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface text-sm font-medium"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── JOURNEY TIMELINE ── */}
+      <section className="m3-enter m3-delay-3 space-y-6">
+        <div className="flex items-center gap-2.5">
+          <Calendar className="w-5 h-5 text-primary" aria-hidden="true" />
+          <h2 className="text-2xl sm:text-3xl font-bold text-on-surface tracking-tight">
+            My journey
+          </h2>
         </div>
 
-        {/* Details */}
-        <Row title="Details">
-          <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
-            {details.map(({ label, value, href }) => (
-              <div key={label} className="border-t-2 border-[#1C1C1A] pt-3">
-                <dt className="text-sm text-[#5C5C58]">{label}</dt>
-                <dd className="text-base font-semibold mt-0.5 break-words">
-                  {href ? (
-                    <a href={href} className={`text-[#1C1C1A] underline underline-offset-4 hover:text-[#FF4F00] ${focusRing}`}>
-                      {value}
-                    </a>
-                  ) : (
-                    value
-                  )}
-                </dd>
+        <ol className="relative list-none p-0 m-0 space-y-4 before:content-[''] before:absolute before:left-[38px] before:top-4 before:bottom-4 before:w-0.5 before:bg-outline-variant/60">
+          {TIMELINE.map(({ year, title, event }) => (
+            <li key={year} className="relative flex items-start gap-4 sm:gap-6">
+              <span className="relative z-10 w-[76px] shrink-0 py-1.5 rounded-full bg-primary-container text-on-primary-container text-center text-sm font-bold tabular-nums border-4 border-surface">
+                {year}
+              </span>
+              <div className="flex-1 rounded-[20px] bg-surface-container border border-outline-variant/40 p-4 sm:p-5 space-y-1">
+                <h3 className="text-base font-bold text-on-surface font-display">{title}</h3>
+                <p className="m-0 text-sm sm:text-base text-on-surface-variant leading-relaxed">
+                  {event}
+                </p>
               </div>
-            ))}
-          </dl>
-        </Row>
-
-        {/* Skills */}
-        <Row title="Skills and tools">
-          <div className="space-y-5">
-            {stack.map(({ group, items }) => (
-              <div key={group} className="grid grid-cols-1 sm:grid-cols-4 gap-2 sm:gap-6 items-baseline">
-                <h3 className="text-sm font-semibold text-[#4D4D4A]">{group}</h3>
-                <ul className="sm:col-span-3 flex flex-wrap gap-2 list-none p-0 m-0">
-                  {items.map((item) => (
-                    <li
-                      key={item}
-                      className="text-sm px-3 py-1 rounded-full bg-[#E2E2E0] border border-[#D5D5D3] text-[#2E2E2C]"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </Row>
-
-        {/* Timeline */}
-        <Row title="My journey">
-          <ol className="list-none p-0 m-0 divide-y divide-[#D5D5D3] border-y border-[#D5D5D3]">
-            {timeline.map(({ year, event }) => (
-              <li key={year} className="grid grid-cols-1 sm:grid-cols-4 gap-1 sm:gap-6 py-4 items-baseline">
-                <span className="text-base font-semibold text-[#FF4F00] tabular-nums">{year}</span>
-                <span className="sm:col-span-3 text-base text-[#3D3D3A] leading-relaxed">{event}</span>
-              </li>
-            ))}
-          </ol>
-        </Row>
-
-        <p className="text-xs text-[#5C5C58] py-8 border-t border-[#D5D5D3]">
-          © 2026 Muhammed Shabeeb Karuvath. All rights reserved.
-        </p>
-      </div>
-    </section>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
   );
 }

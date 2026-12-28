@@ -1,108 +1,91 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { Github, Linkedin, Instagram, Mail } from 'lucide-react';
+import { PROFILE, SOCIALS } from '../data/portfolio';
 
-const socials = [
-  { 
-    href: 'https://github.com/Shabeebkaruvath', 
-    label: 'GITHUB', 
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-        <path d="M9 18c-4.51 2-5-2-7-2" />
-      </svg>
-    )
-  },
-  { 
-    href: 'https://www.linkedin.com/in/Shabeebkaruvath', 
-    label: 'LINKEDIN', 
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-        <rect width="4" height="12" x="2" y="9" />
-        <circle cx="4" cy="4" r="2" />
-      </svg>
-    )
-  },
-  { 
-    href: 'https://www.instagram.com/just.shabeeb', 
-    label: 'INSTAGRAM', 
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-      </svg>
-    )
-  },
-];
+const ICON_MAP = {
+  github: Github,
+  linkedin: Linkedin,
+  instagram: Instagram,
+};
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full bg-[#EBEBEA] border-t border-[#D5D5D3] font-mono text-[#1C1C1A] selection:bg-[#FF4F00] selection:text-white pb-4 md:pb-0">
-      <div className="max-w-6xl mx-auto px-5 md:px-10">
-        
-        {/* INTERACTION CHASSIS MATRIX */}
-        <div className="grid grid-cols-1 md:grid-cols-3 border-b border-[#D5D5D3] min-h-[56px] items-stretch text-[11px]">
-          
-          {/* PANEL A: SYSTEM HARDWARE SPECS */}
-          <div className="flex items-center justify-center md:justify-start gap-5 py-4 md:py-0 md:pr-4 border-b md:border-b-0 md:border-r border-[#D5D5D3]">
-            <div>
-              <div className="text-[8px] font-bold tracking-widest text-[#7E7E7A] mb-0.5">BUILD</div>
-              <div className="font-bold tracking-wider text-[#1C1C1A]">PORTFOLIO_V2</div>
+    <footer className="w-full bg-surface-container-low border-t border-outline-variant/60 text-on-surface pb-24 md:pb-0">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
+          {/* Brand & status */}
+          <div className="space-y-2.5">
+            <div className="flex items-center gap-3">
+              <span className="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-display font-bold text-xs">
+                {PROFILE.shortName}
+              </span>
+              <span className="font-display font-semibold text-base text-on-surface">
+                {PROFILE.fullName}
+              </span>
             </div>
-            <div className="w-[1px] h-6 bg-[#D5D5D3]" />
-            <div>
-              <div className="text-[8px] font-bold tracking-widest text-[#7E7E7A] mb-0.5">STACK</div>
-              <div className="font-bold tracking-wider text-[#1C1C1A]">REACT // VITE</div>
-            </div>
+            <p className="text-sm text-on-surface-variant flex items-center gap-2">
+              <span
+                className="w-2 h-2 rounded-full bg-success inline-block shrink-0"
+                aria-hidden="true"
+              />
+              <span>
+                {PROFILE.location} · {PROFILE.availability}
+              </span>
+            </p>
           </div>
 
-          {/* PANEL B: TACTILE PARAMETER I/O */}
-          <div className="flex items-stretch justify-center bg-[#E2E2E0]/50">
-            {socials.map(({ href, label, icon }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={label}
-                className="flex flex-col items-center justify-center gap-1.5 px-6 py-4 md:py-0 border-r last:border-r-0 border-[#D5D5D3] text-[#5A6E6A] hover:bg-[#1C1C1A] hover:text-[#FF4F00] transition-all duration-150 group no-underline"
+          {/* Quick links */}
+          <nav aria-label="Footer navigation" className="flex flex-wrap gap-2">
+            {[
+              { to: '/', label: 'Home' },
+              { to: '/about', label: 'About' },
+              { to: '/projects', label: 'Projects' },
+              { to: '/contact', label: 'Contact' },
+            ].map(({ to, label }) => (
+              <Link
+                key={to}
+                to={to}
+                className="m3-state m3-focus px-3.5 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-on-surface no-underline"
               >
-                <div className="transition-transform duration-100 group-hover:scale-105">
-                  {icon}
-                </div>
-                <span className="text-[8px] font-bold tracking-widest group-hover:text-white">{label}</span>
-              </a>
+                <span>{label}</span>
+              </Link>
             ))}
-          </div>
+          </nav>
 
-          {/* PANEL C: REGISTERED CREDENTIALS */}
-          <div className="flex items-center justify-center md:justify-end gap-5 py-4 md:py-0 md:pl-4 border-t md:border-t-0 md:border-l border-[#D5D5D3]">
-            <div className="text-center md:text-right">
-              <div className="text-[8px] font-bold tracking-widest text-[#7E7E7A] mb-0.5">AUTHOR</div>
-              <div className="font-bold tracking-wider text-[#1C1C1A]">SK-001</div>
-            </div>
-            <div className="w-[1px] h-6 bg-[#D5D5D3]" />
-            <div className="text-center md:text-right">
-              <div className="text-[8px] font-bold tracking-widest text-[#7E7E7A] mb-0.5">SYS_YEAR</div>
-              <div className="font-bold tracking-wider text-[#1C1C1A]">{currentYear}</div>
-            </div>
+          {/* M3 tonal social icon buttons */}
+          <div className="flex items-center gap-2">
+            {SOCIALS.map(({ id, label, href }) => {
+              const Icon = ICON_MAP[id];
+              return (
+                <a
+                  key={id}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="m3-state m3-focus w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors no-underline"
+                >
+                  <Icon className="w-[18px] h-[18px]" aria-hidden="true" />
+                </a>
+              );
+            })}
+            <a
+              href={`mailto:${PROFILE.email}`}
+              aria-label="Email"
+              className="m3-state m3-focus w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant hover:text-primary flex items-center justify-center transition-colors no-underline"
+            >
+              <Mail className="w-[18px] h-[18px]" aria-hidden="true" />
+            </a>
           </div>
-
         </div>
 
-        {/* BOTTOM METRICS TAPE */}
-        <div className="flex flex-col sm:flex-row items-center justify-between py-4 text-[9px] font-medium tracking-widest text-[#7E7E7A] gap-2 text-center sm:text-left">
-          <span>
-            © {currentYear} MUHAMMED SHABEEB KARUVATH // DIGITAL CONSOLE MATRIX[cite: 1]
-          </span>
-          <span className="flex items-center gap-1.5 text-[#5A6E6A]">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-pulse" />
-            KERALA, IN // STATUS: OPEN_TO_WORK
-          </span>
+        <div className="mt-8 pt-6 border-t border-outline-variant/50 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-on-surface-variant">
+          <p className="m-0">© {currentYear} {PROFILE.fullName}. All rights reserved.</p>
+          <p className="m-0 font-mono">Built with React · Material 3 · Vite PWA</p>
         </div>
-
       </div>
     </footer>
   );

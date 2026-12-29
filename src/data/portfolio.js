@@ -2,14 +2,14 @@ export const PROFILE = {
   name: 'Shabeeb Karuvath',
   fullName: 'Muhammed Shabeeb Karuvath',
   shortName: 'SK',
-  role: 'React Developer & M.Sc. Machine Learning Student',
+  role: 'ReactJS Developer & M.Sc. Machine Learning Student',
   headline: 'Building crisp web interfaces and intelligent ML experiences.',
   bioLead:
-    'React developer with 2+ years of experience, currently studying for an M.Sc. in Machine Learning in Kerala, India.',
+    'ReactJS developer with two years of freelance experience, currently pursuing an M.Sc. in Computer Science (Machine Learning) at the University of Kerala.',
   bioSub:
-    'I focus on fast, accessible web apps that feel effortless on every screen — and I’m bridging front-end craft with applied machine learning.',
+    'I build responsive web apps, PWAs, and end-to-end machine learning and computer vision pipelines — and I teach high school Computer Science and Informatics Practices.',
   email: 'shabeebkaruvath@gmail.com',
-  location: 'Kerala, India',
+  location: 'Kozhikode, Kerala, India',
   availability: 'Open to opportunities',
   formspreeUrl: 'https://formspree.io/f/mzzaqrvp',
 };
@@ -24,8 +24,8 @@ export const SOCIALS = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/Shabeebkaruvath',
-    handle: 'in/Shabeebkaruvath',
+    href: 'https://www.linkedin.com/in/shabeebkaruvath',
+    handle: 'in/shabeebkaruvath',
   },
   {
     id: 'instagram',
@@ -36,7 +36,7 @@ export const SOCIALS = [
 ];
 
 export const FACTS = [
-  { value: '2+ yrs', label: 'Building React web apps' },
+  { value: '2 yrs', label: 'Freelance ReactJS development' },
   { value: 'M.Sc.', label: 'Machine Learning candidate' },
   { value: '05', label: 'Shipped web & ML projects' },
   { value: 'Kerala, IN', label: 'Remote & local friendly' },
@@ -46,38 +46,43 @@ export const SERVICES = [
   {
     id: 'web',
     title: 'Web & PWA Engineering',
-    text: 'Fast, responsive React applications and installable Progressive Web Apps designed to feel native across desktop and mobile.',
-    highlights: ['React 19', 'Tailwind CSS', 'Vite PWA'],
+    text: 'Responsive ReactJS applications and installable Progressive Web Apps, deployed on GitHub Pages and Vercel.',
+    highlights: ['ReactJS', 'Tailwind CSS', 'Vite PWA'],
   },
   {
     id: 'ml',
-    title: 'Applied Machine Learning',
-    text: 'Building recommendation systems, fuzzy logic classifiers, and computer vision models — then connecting them to clean UIs.',
-    highlights: ['Python', 'Neural Networks', 'OpenCV'],
+    title: 'Machine Learning & Computer Vision',
+    text: 'Building recommendation systems, spam classifiers, and computer vision pipelines for detection, tracking, and analysis.',
+    highlights: ['Python', 'TensorFlow/Keras', 'YOLOv8', 'OpenCV'],
   },
 ];
 
 export const SKILL_GROUPS = [
   {
-    group: 'Front-end',
-    items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'PWA'],
+    group: 'Languages',
+    items: ['Python', 'JavaScript', 'C', 'C++', 'R', 'SQL', 'HTML', 'CSS'],
   },
   {
-    group: 'Machine learning',
-    items: ['Python', 'Neural networks', 'OpenCV', 'Fuzzy logic'],
+    group: 'Web development',
+    items: ['ReactJS', 'Vite', 'Tailwind CSS', 'React Router', 'Bootstrap', 'Lucide React', 'PWA', 'Formspree', 'EmailJS'],
   },
   {
-    group: 'Tools & workflow',
-    items: ['Vite', 'Git', 'GitHub', 'Figma', 'VS Code'],
+    group: 'Machine learning & vision',
+    items: ['scikit-learn', 'TensorFlow/Keras', 'OpenCV', 'scikit-fuzzy', 'YOLOv8', 'ByteTrack', 'GAT', 'Pandas', 'NumPy', 'Matplotlib'],
+  },
+  {
+    group: 'Tools & platforms',
+    items: ['Git', 'GitHub', 'GitHub Pages', 'Vercel', 'Linux (Fedora)', 'Django'],
   },
 ];
 
 export const DETAILS = [
   { label: 'Full name', value: 'Muhammed Shabeeb Karuvath' },
   { label: 'Age', value: '22' },
-  { label: 'Location', value: 'Kerala, India' },
-  { label: 'Role', value: 'Front-end developer' },
-  { label: 'Education', value: 'M.Sc. Machine Learning' },
+  { label: 'Location', value: 'Kozhikode, Kerala, India' },
+  { label: 'Role', value: 'ReactJS developer & CS teacher' },
+  { label: 'Education', value: 'M.Sc. Computer Science (Machine Learning)' },
+  { label: 'Languages', value: 'Malayalam, English' },
   { label: 'Availability', value: 'Open to work' },
   { label: 'Email', value: 'shabeebkaruvath@gmail.com', href: 'mailto:shabeebkaruvath@gmail.com' },
 ];
@@ -85,18 +90,13 @@ export const DETAILS = [
 export const TIMELINE = [
   {
     year: '2026',
-    title: 'MLOps & Real-time PWAs',
-    event: 'Working on MLOps pipelines and real-time PWA scheduling systems.',
+    title: 'Football Analytics with ML',
+    event: 'Developing OpenTactic, a defensive formation analysis model using Graph Attention Networks.',
   },
   {
     year: '2025',
-    title: 'Bridging AI & Interfaces',
-    event: 'Connected front-end state with AI models and launched version 2 of this portfolio.',
-  },
-  {
-    year: '2024',
-    title: 'M.Sc. in Machine Learning',
-    event: 'Started my M.Sc. in Machine Learning and researched fuzzy logic systems.',
+    title: 'M.Sc. & Teaching',
+    event: 'Completed my BCA, started an M.Sc. in Computer Science (Machine Learning) at the University of Kerala, and began teaching at Lesson Academy.',
   },
   {
     year: '2023',
@@ -105,19 +105,30 @@ export const TIMELINE = [
   },
   {
     year: '2022',
-    title: 'First React Ship',
-    event: 'Started learning React and shipped my first public web project.',
+    title: 'BCA & First React Ship',
+    event: 'Began my BCA at CHMKM Government College, Tanur, and shipped my first public React project.',
   },
 ];
 
 export const PROJECTS = [
   {
+    id: 'opentactic',
+    category: 'ML',
+    status: 'In Progress',
+    title: 'OpenTactic',
+    stack: ['Python', 'GAT', 'YOLOv8', 'ByteTrack', 'Homography'],
+    desc: 'Football defensive formation analysis using Graph Attention Networks on the DFL Bundesliga dataset, with a vision pipeline that maps player positions to 2D pitch coordinates.',
+    github: 'https://github.com/Shabeebkaruvath/OpenTactics',
+    image: null,
+    year: '2026',
+  },
+  {
     id: 'movie-recommendation-model',
     category: 'ML',
     status: 'Shipped',
-    title: 'Movie Recommendation Model',
-    stack: ['Python', 'Machine Learning', 'Content-based Filtering', 'Data Processing'],
-    desc: 'Machine learning model recommending movies based on genres, directors, actors, and metadata using similarity analysis and content-based filtering techniques.',
+    title: 'Movie Recommendation System',
+    stack: ['Python', 'Machine Learning', 'Text Vectorization', 'Similarity Analysis'],
+    desc: 'Multi-model recommendation system built on the TMDB 5000 dataset, evaluating three text-vectorization and similarity models.',
     github: 'https://github.com/Shabeebkaruvath/Movie-Recomendation-Model',
     image: null,
     year: '2026',
@@ -126,21 +137,21 @@ export const PROJECTS = [
     id: 'fuzzy-spam-detector',
     category: 'ML',
     status: 'Shipped',
-    title: 'Fuzzy Spam Detector',
-    stack: ['Python', 'Fuzzy logic', 'ML', 'NLP'],
-    desc: 'Rule-based spam classifier built on the skfuzzy inference engine. Extracts 5 signal features — keyword score, uppercase ratio, exclamation density, digit ratio, and URL score — returning SPAM/HAM with confidence.',
+    title: 'Hybrid Fuzzy Spam Classifier',
+    stack: ['Python', 'scikit-fuzzy', 'TF-IDF', 'Naïve Bayes'],
+    desc: 'Spam email classifier combining fuzzy logic (skfuzzy) with TF-IDF features and Multinomial Naïve Bayes.',
     github: 'https://github.com/Shabeebkaruvath/spam-mail-detection',
     image: null,
     year: '2026',
   },
   {
-    id: 'product-aggregator',
+    id: 'shopnest',
     category: 'Web',
     status: 'Shipped',
-    title: 'Product Aggregator',
-    stack: ['React', 'API integration', 'UI/UX'],
-    desc: 'Multi-source platform aggregating products so shoppers can compare prices and features before buying, powered by a synchronized data pipeline.',
-    github: 'https://github.com/Shabeebkaruvath/fproject',
+    title: 'ShopNest',
+    stack: ['React', 'Django REST Framework', 'Python', 'Firebase'],
+    desc: 'Full-stack product aggregation and price comparison platform with web scraping, product search, price sorting, and user accounts with carts.',
+    github: 'https://github.com/Shabeebkaruvath/ShopNest',
     image: 'https://github.com/user-attachments/assets/b5f83cd2-1666-4ba9-aa95-d54f165cd7c0',
     year: '2024',
   },
@@ -149,21 +160,21 @@ export const PROJECTS = [
     category: 'Web',
     status: 'Shipped',
     title: 'CashFlow',
-    stack: ['React', 'Charts', 'State management'],
-    desc: 'Personal finance tracker featuring expense logging, budget management, and interactive spending visualisations with full CRUD and persistent local state.',
+    stack: ['React', 'Tailwind CSS', 'Firebase', 'Cloud Firestore'],
+    desc: 'Personal finance dashboard tracking income, expenses, and bank balances, with authentication, real-time sync, date filtering, and summaries.',
     github: 'https://github.com/Shabeebkaruvath/CashFlow',
     image: 'https://github.com/user-attachments/assets/d9dd56a9-bfbc-4904-ad35-fe90a49bede8',
     year: '2024',
   },
   {
-    id: 'weather-app',
+    id: 'karakas',
     category: 'Web',
     status: 'Shipped',
-    title: 'Weather App',
-    stack: ['React', 'REST API', 'Responsive'],
-    desc: 'Real-time weather application delivering live forecasts and hourly updates from meteorological APIs with a responsive layout across viewports.',
-    github: 'https://github.com/Shabeebkaruvath/Reactjs-Weather-app-',
+    title: 'Karakas',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'JSONBin API'],
+    desc: 'University arts festival website with event schedules, participant details, live results, faculty leaderboards, and an admin dashboard.',
+    github: 'https://github.com/Shabeebkaruvath/karakas',
     image: null,
-    year: '2022',
+    year: '',
   },
 ];

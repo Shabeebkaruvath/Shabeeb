@@ -27,11 +27,11 @@ export default function About() {
           <p className="text-base sm:text-lg text-on-surface-variant flex flex-wrap items-center gap-x-4 gap-y-2">
             <span className="inline-flex items-center gap-1.5">
               <Briefcase className="w-4 h-4 text-primary" aria-hidden="true" />
-              Front-end Developer
+              ReactJS Developer
             </span>
             <span className="inline-flex items-center gap-1.5">
               <GraduationCap className="w-4 h-4 text-primary" aria-hidden="true" />
-              M.Sc. Machine Learning
+              M.Sc. Computer Science (ML)
             </span>
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="w-4 h-4 text-primary" aria-hidden="true" />
@@ -53,24 +53,22 @@ export default function About() {
         <article className="lg:col-span-8 rounded-[28px] bg-surface-container p-6 sm:p-8 space-y-4 text-sm sm:text-base text-on-surface-variant leading-relaxed">
           <h2 className="text-2xl font-bold text-on-surface mb-2">Hello</h2>
           <p>
-            I&apos;m Shabeeb — a front-end engineer focused on building clean, responsive web
-            interfaces with ReactJS. Over the past 2+ years, I&apos;ve designed and shipped
-            structured web applications, turning layout logic and application state into fast,
-            reliable experiences.
+            I&apos;m Shabeeb — a ReactJS developer with two years of freelance experience building
+            responsive web applications and Progressive Web Apps, deployed on GitHub Pages and
+            Vercel.
           </p>
           <p>
-            I work comfortably with React, modern JavaScript architecture, and utility frameworks
-            like Tailwind CSS. I pay close attention to performance footprints — optimizing
-            everything from subtle micro-interactions to bundle size and offline resilience.
+            I&apos;m currently pursuing an M.Sc. in Computer Science, specializing in Machine
+            Learning, at the University of Kerala. I also work on machine learning and computer
+            vision projects, including OpenTactic, a football defensive formation analysis model.
           </p>
           <p>
-            Currently pursuing an M.Sc. in Machine Learning, I&apos;m actively bridging interface
-            engineering with data-driven intelligence. Whether working solo or collaborating across a
-            team, I bring thoughtful execution and deep curiosity.
+            Alongside this, I teach high school Computer Science and Informatics Practices, covering Python,
+            SQL, computer networks, web technology, and C++.
           </p>
           <p>
-            I&apos;m open to engineering challenges and product collaborations. If you value clean
-            craft paired with curiosity about AI, let&apos;s connect.
+            I&apos;m open to engineering challenges and product collaborations. If you&apos;re
+            working on web, machine learning, or sports tech, let&apos;s connect.
           </p>
         </article>
 

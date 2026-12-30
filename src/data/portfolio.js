@@ -164,7 +164,7 @@ export const PROJECTS = [
     desc: 'Personal finance dashboard tracking income, expenses, and bank balances, with authentication, real-time sync, date filtering, and summaries.',
     github: 'https://github.com/Shabeebkaruvath/CashFlow',
     live: 'https://shabeebkaruvath.github.io/CashFlow/',
-    image: 'https://github.com/user-attachments/assets/d9dd56a9-bfbc-4904-ad35-fe90a49bede8',
+    image: 'https://private-user-images.githubusercontent.com/89894784/765497618-e0ef8a24-1911-4f96-96a3-8c8abf581abc.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg2MTgzNDAsIm5iZiI6MTc5ODYxODA0MCwicGF0aCI6Ii84OTg5NDc4NC83NjU0OTc2MTgtZTBlZjhhMjQtMTkxMS00Zjk2LTk2YTMtOGM4YWJmNTgxYWJjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjMwVDA4MDcyMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ3YTUxZDhlODU4ZDQzYzBiN2FiMWFjNTZmMmNlNjMwZGQ1ZDM0MTVjNTIzNTQ1ODQyMjczMDdkYThmODQ2YjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.MPJaeCeUPh4qEYHS1zb_phb_eG4SiRzRtroTiHNiZag',
     year: '2024',
   },
   {
@@ -176,6 +176,6 @@ export const PROJECTS = [
     desc: 'University arts festival website with event schedules, participant details, live results, faculty leaderboards, and an admin dashboard.',
     github: 'https://github.com/Shabeebkaruvath/karakas',
     image: null,
-    year: '',
+    year: '2025',
   },
 ];

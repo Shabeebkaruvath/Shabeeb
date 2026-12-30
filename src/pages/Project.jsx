@@ -83,7 +83,19 @@ function ProjectCard({ project }) {
           ))}
         </ul>
 
-        <div className="pt-2">
+        <div className="pt-2 flex flex-wrap gap-2">
+          {project.live && (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="m3-state m3-focus inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary-container text-on-primary-container text-sm font-medium no-underline"
+            >
+              <ExternalLink className="w-4 h-4" aria-hidden="true" />
+              <span>Live preview</span>
+              <span className="sr-only"> of {project.title} (opens in a new tab)</span>
+            </a>
+          )}
           <a
             href={project.github}
             target="_blank"

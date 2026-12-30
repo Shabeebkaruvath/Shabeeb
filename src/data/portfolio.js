@@ -163,6 +163,7 @@ export const PROJECTS = [
     stack: ['React', 'Tailwind CSS', 'Firebase', 'Cloud Firestore'],
     desc: 'Personal finance dashboard tracking income, expenses, and bank balances, with authentication, real-time sync, date filtering, and summaries.',
     github: 'https://github.com/Shabeebkaruvath/CashFlow',
+    live: 'https://shabeebkaruvath.github.io/CashFlow/',
     image: 'https://github.com/user-attachments/assets/d9dd56a9-bfbc-4904-ad35-fe90a49bede8',
     year: '2024',
   },

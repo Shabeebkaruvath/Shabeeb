@@ -2,12 +2,12 @@ export const PROFILE = {
   name: 'Shabeeb Karuvath',
   fullName: 'Muhammed Shabeeb Karuvath',
   shortName: 'SK',
-  role: 'ReactJS Developer & M.Sc. Machine Learning Student',
-  headline: 'Building crisp web interfaces and intelligent ML experiences.',
+  role: 'Machine Learning Developer & M.Sc. Student',
+  headline: 'Building intelligent ML systems and crisp web interfaces.',
   bioLead:
-    'ReactJS developer with two years of freelance experience, currently pursuing an M.Sc. in Computer Science (Machine Learning) at the University of Kerala.',
+    'Machine learning developer and M.Sc. Computer Science (Machine Learning) student at the University of Kerala, with freelance ReactJS experience.',
   bioSub:
-    'I build responsive web apps, PWAs, and end-to-end machine learning and computer vision pipelines — and I teach high school Computer Science and Informatics Practices.',
+    'I build end-to-end machine learning and computer vision pipelines, responsive web apps and PWAs, and I teach high school Computer Science and Informatics Practices.',
   email: 'shabeebkaruvath@gmail.com',
   location: 'Kozhikode, Kerala, India',
   availability: 'Open to opportunities',
@@ -44,16 +44,16 @@ export const FACTS = [
 
 export const SERVICES = [
   {
-    id: 'web',
-    title: 'Web & PWA Engineering',
-    text: 'Responsive ReactJS applications and installable Progressive Web Apps, deployed on GitHub Pages and Vercel.',
-    highlights: ['ReactJS', 'Tailwind CSS', 'Vite PWA'],
-  },
-  {
     id: 'ml',
     title: 'Machine Learning & Computer Vision',
     text: 'Building recommendation systems, spam classifiers, and computer vision pipelines for detection, tracking, and analysis.',
     highlights: ['Python', 'TensorFlow/Keras', 'YOLOv8', 'OpenCV'],
+  },
+  {
+    id: 'web',
+    title: 'Web & PWA Engineering',
+    text: 'Responsive ReactJS applications and installable Progressive Web Apps, with Django REST or Firebase backends, deployed on GitHub Pages and Vercel.',
+    highlights: ['ReactJS', 'Tailwind CSS', 'Vite PWA'],
   },
 ];
 
@@ -64,7 +64,7 @@ export const SKILL_GROUPS = [
   },
   {
     group: 'Web development',
-    items: ['ReactJS', 'Vite', 'Tailwind CSS', 'React Router', 'Bootstrap', 'Lucide React', 'PWA', 'Formspree', 'EmailJS'],
+    items: ['ReactJS', 'Vite', 'Tailwind CSS', 'React Router', 'Bootstrap', 'Lucide React', 'PWA', 'Django', 'Django REST Framework', 'REST APIs', 'Firebase', 'Cloud Firestore', 'Formspree', 'EmailJS'],
   },
   {
     group: 'Machine learning & vision',
@@ -72,7 +72,11 @@ export const SKILL_GROUPS = [
   },
   {
     group: 'Tools & platforms',
-    items: ['Git', 'GitHub', 'GitHub Pages', 'Vercel', 'Linux (Fedora)', 'Django'],
+    items: ['Git', 'GitHub', 'GitHub Pages', 'Vercel', 'Linux (Fedora)'],
+  },
+  {
+    group: 'Areas of interest',
+    items: ['Machine Learning', 'Computer Vision', 'Machine Vision', 'Natural Language Processing', 'Web Development', 'Sports Technology'],
   },
 ];
 
@@ -80,8 +84,8 @@ export const DETAILS = [
   { label: 'Full name', value: 'Muhammed Shabeeb Karuvath' },
   { label: 'Age', value: '22' },
   { label: 'Location', value: 'Kozhikode, Kerala, India' },
-  { label: 'Role', value: 'ReactJS developer & CS teacher' },
-  { label: 'Education', value: 'M.Sc. Computer Science (Machine Learning)' },
+  { label: 'Role', value: 'Machine Learning developer & CS teacher' },
+  { label: 'Education', value: 'M.Sc. Computer Science (Machine Learning), 2025 – 2027' },
   { label: 'Languages', value: 'Malayalam, English' },
   { label: 'Availability', value: 'Open to work' },
   { label: 'Email', value: 'shabeebkaruvath@gmail.com', href: 'mailto:shabeebkaruvath@gmail.com' },
@@ -99,14 +103,24 @@ export const TIMELINE = [
     event: 'Completed my BCA, started an M.Sc. in Computer Science (Machine Learning) at the University of Kerala, and began teaching at Lesson Academy.',
   },
   {
-    year: '2023',
-    title: 'Freelance Delivery',
-    event: 'Delivered 3 full-stack web projects as a freelancer.',
+    year: '2024',
+    title: 'Freelance ReactJS Development',
+    event: 'Started freelancing, building and deploying responsive web apps and PWAs with ReactJS.',
   },
   {
     year: '2022',
     title: 'BCA & First React Ship',
     event: 'Began my BCA at CHMKM Government College, Tanur, and shipped my first public React project.',
+  },
+  {
+    year: '2021',
+    title: 'Higher Secondary',
+    event: 'Completed Class 12 at Government Model Higher Secondary School, Calicut University.',
+  },
+  {
+    year: '2019',
+    title: 'SSLC',
+    event: 'Completed Class 10 at V.P.K.M.M. Higher Secondary School.',
   },
 ];
 
@@ -119,7 +133,7 @@ export const PROJECTS = [
     stack: ['Python', 'GAT', 'YOLOv8', 'ByteTrack', 'Homography'],
     desc: 'Football defensive formation analysis using Graph Attention Networks on the DFL Bundesliga dataset, with a vision pipeline that maps player positions to 2D pitch coordinates.',
     github: 'https://github.com/Shabeebkaruvath/OpenTactics',
-    image: null,
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Football_pitch_metric.svg',
     year: '2026',
   },
   {
@@ -130,7 +144,7 @@ export const PROJECTS = [
     stack: ['Python', 'Machine Learning', 'Text Vectorization', 'Similarity Analysis'],
     desc: 'Multi-model recommendation system built on the TMDB 5000 dataset, evaluating three text-vectorization and similarity models.',
     github: 'https://github.com/Shabeebkaruvath/Movie-Recomendation-Model',
-    image: null,
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Amc30ontariomills.jpg',
     year: '2026',
   },
   {
@@ -141,7 +155,7 @@ export const PROJECTS = [
     stack: ['Python', 'scikit-fuzzy', 'TF-IDF', 'Naïve Bayes'],
     desc: 'Spam email classifier combining fuzzy logic (skfuzzy) with TF-IDF features and Multinomial Naïve Bayes.',
     github: 'https://github.com/Shabeebkaruvath/spam-mail-detection',
-    image: null,
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mailfence_Demo_Mailbox_Screenshot.png',
     year: '2026',
   },
   {
@@ -164,7 +178,7 @@ export const PROJECTS = [
     desc: 'Personal finance dashboard tracking income, expenses, and bank balances, with authentication, real-time sync, date filtering, and summaries.',
     github: 'https://github.com/Shabeebkaruvath/CashFlow',
     live: 'https://shabeebkaruvath.github.io/CashFlow/',
-    image: 'https://private-user-images.githubusercontent.com/89894784/765497618-e0ef8a24-1911-4f96-96a3-8c8abf581abc.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg2MTgzNDAsIm5iZiI6MTc5ODYxODA0MCwicGF0aCI6Ii84OTg5NDc4NC83NjU0OTc2MTgtZTBlZjhhMjQtMTkxMS00Zjk2LTk2YTMtOGM4YWJmNTgxYWJjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjMwVDA4MDcyMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ3YTUxZDhlODU4ZDQzYzBiN2FiMWFjNTZmMmNlNjMwZGQ1ZDM0MTVjNTIzNTQ1ODQyMjczMDdkYThmODQ2YjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.MPJaeCeUPh4qEYHS1zb_phb_eG4SiRzRtroTiHNiZag',
+    image: 'https://github.com/user-attachments/assets/d9dd56a9-bfbc-4904-ad35-fe90a49bede8',
     year: '2024',
   },
   {
@@ -175,7 +189,7 @@ export const PROJECTS = [
     stack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'JSONBin API'],
     desc: 'University arts festival website with event schedules, participant details, live results, faculty leaderboards, and an admin dashboard.',
     github: 'https://github.com/Shabeebkaruvath/karakas',
-    image: null,
-    year: '2025',
+    image: 'https://raw.githubusercontent.com/Shabeebkaruvath/karakas/HEAD/cover1.jpeg',
+    year: '',
   },
 ];

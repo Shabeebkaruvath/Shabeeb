@@ -31,7 +31,7 @@ export default function About() {
           <p className="text-base sm:text-lg text-on-surface-variant flex flex-wrap items-center gap-x-4 gap-y-2">
             <span className="inline-flex items-center gap-1.5">
               <Briefcase className="w-4 h-4 text-primary" aria-hidden="true" />
-              ReactJS Developer
+              Machine Learning Developer
             </span>
             <span className="inline-flex items-center gap-1.5">
               <GraduationCap className="w-4 h-4 text-primary" aria-hidden="true" />
@@ -68,22 +68,24 @@ export default function About() {
         <article className="lg:col-span-8 rounded-[28px] bg-surface-container p-6 sm:p-8 space-y-4 text-sm sm:text-base text-on-surface-variant leading-relaxed">
           <h2 className="text-2xl font-bold text-on-surface mb-2">Hello</h2>
           <p>
-            I&apos;m Shabeeb — a ReactJS developer with two years of freelance experience building
-            responsive web applications and Progressive Web Apps, deployed on GitHub Pages and
-            Vercel.
+            I&apos;m Shabeeb, a machine learning developer and M.Sc. Computer Science (Machine
+            Learning) student at the University of Kerala. I build end-to-end machine learning and
+            computer vision pipelines, including OpenTactic, a football defensive formation
+            analysis model.
           </p>
           <p>
-            I&apos;m currently pursuing an M.Sc. in Computer Science, specializing in Machine
-            Learning, at the University of Kerala. I also work on machine learning and computer
-            vision projects, including OpenTactic, a football defensive formation analysis model.
+            I also work as a freelance ReactJS developer, building responsive web applications and
+            Progressive Web Apps deployed on GitHub Pages and Vercel.
           </p>
           <p>
-            Alongside this, I teach high school Computer Science and Informatics Practices, covering Python,
-            SQL, computer networks, web technology, and C++.
+            Since August 2025, I&apos;ve been teaching high school Computer Science and Informatics
+            Practices at Lesson Academy, Thiruvananthapuram, covering Python, SQL, computer
+            networks, web technology, and C++.
           </p>
           <p>
-            I&apos;m open to engineering challenges and product collaborations. If you&apos;re
-            working on web, machine learning, or sports tech, let&apos;s connect.
+            My interests include machine learning, computer vision, natural language processing,
+            web development, and sports technology. If you&apos;re working on any of these,
+            let&apos;s connect.
           </p>
         </article>
 

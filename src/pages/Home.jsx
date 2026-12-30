@@ -279,7 +279,7 @@ export default function Home() {
             Have a project or role in mind?
           </h2>
           <p className="text-sm sm:text-base text-on-primary-container/85 leading-relaxed">
-            I&apos;m always happy to chat about front-end engineering, ML prototypes, or collaborative ideas.
+            I&apos;m always happy to chat about machine learning, computer vision, web development, or collaborative ideas.
           </p>
         </div>
         <Link

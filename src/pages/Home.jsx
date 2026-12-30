@@ -9,7 +9,7 @@ import {
   ExternalLink,
   Mail,
 } from 'lucide-react';
-import profileImage from '../assets/photo.webp';
+import profileImage from '../assets/image1.jpg';
 import {
   PROFILE,
   FACTS,

@@ -144,7 +144,7 @@ export const PROJECTS = [
     stack: ['Python', 'Machine Learning', 'Text Vectorization', 'Similarity Analysis'],
     desc: 'Multi-model recommendation system built on the TMDB 5000 dataset, evaluating three text-vectorization and similarity models.',
     github: 'https://github.com/Shabeebkaruvath/Movie-Recomendation-Model',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Amc30ontariomills.jpg',
+    image: '',
     year: '2026',
   },
   {
@@ -155,7 +155,7 @@ export const PROJECTS = [
     stack: ['Python', 'scikit-fuzzy', 'TF-IDF', 'Naïve Bayes'],
     desc: 'Spam email classifier combining fuzzy logic (skfuzzy) with TF-IDF features and Multinomial Naïve Bayes.',
     github: 'https://github.com/Shabeebkaruvath/spam-mail-detection',
-    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mailfence_Demo_Mailbox_Screenshot.png',
+    image: ' ',
     year: '2026',
   },
   {
@@ -166,7 +166,7 @@ export const PROJECTS = [
     stack: ['React', 'Django REST Framework', 'Python', 'Firebase'],
     desc: 'Full-stack product aggregation and price comparison platform with web scraping, product search, price sorting, and user accounts with carts.',
     github: 'https://github.com/Shabeebkaruvath/ShopNest',
-    image: 'https://github.com/user-attachments/assets/b5f83cd2-1666-4ba9-aa95-d54f165cd7c0',
+    image: 'https://private-user-images.githubusercontent.com/89894784/765713791-64b9028f-d0cd-4e39-9d0d-5ca76dc5b490.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg2MjgwMTUsIm5iZiI6MTc5ODYyNzcxNSwicGF0aCI6Ii84OTg5NDc4NC83NjU3MTM3OTEtNjRiOTAyOGYtZDBjZC00ZTM5LTlkMGQtNWNhNzZkYzViNDkwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjMwVDEwNDgzNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTkzYzE0OTIyM2E3N2JiZmE3M2JjNDhiNzM0ZWI1ZTI2YzEyNTI4NWUxNTYyZGFiOWRjZWQ1NjlmNGIzMzBhM2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9._r_Rfh0FCBIlhSJ0cE8WWfj2II0hBbhLdwAc0JMCZFU',
     year: '2024',
   },
   {

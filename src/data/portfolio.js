@@ -82,9 +82,9 @@ export const SKILL_GROUPS = [
 
 export const DETAILS = [
   { label: 'Full name', value: 'Muhammed Shabeeb Karuvath' },
-  { label: 'Age', value: '22' },
+  { label: 'Age', value: '23' },
   { label: 'Location', value: 'Kozhikode, Kerala, India' },
-  { label: 'Role', value: 'Machine Learning developer & CS teacher' },
+  { label: 'Role', value: 'Machine Learning developer & Computer Science Teacher' },
   { label: 'Education', value: 'M.Sc. Computer Science (Machine Learning), 2025 – 2027' },
   { label: 'Languages', value: 'Malayalam, English' },
   { label: 'Availability', value: 'Open to work' },

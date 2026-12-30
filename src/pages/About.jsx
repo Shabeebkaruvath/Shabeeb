@@ -8,8 +8,12 @@ import {
   Mail,
   Sparkles,
   Calendar,
+  Download,
 } from 'lucide-react';
 import { PROFILE, DETAILS, SKILL_GROUPS, TIMELINE } from '../data/portfolio';
+
+const CV_DOWNLOAD_URL =
+  'https://drive.google.com/uc?export=download&id=1Omv4ikla_8k303oi-UvGuTWVLagTHJdZ';
 
 export default function About() {
   return (
@@ -39,13 +43,24 @@ export default function About() {
             </span>
           </p>
         </div>
-        <Link
-          to="/contact"
-          className="m3-state m3-focus inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary text-sm font-medium shrink-0 no-underline"
-        >
-          <span>Contact me</span>
-          <ArrowRight className="w-4 h-4" aria-hidden="true" />
-        </Link>
+        <div className="flex flex-wrap gap-3 shrink-0">
+          <Link
+            to="/contact"
+            className="m3-state m3-focus inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary text-sm font-medium shrink-0 no-underline"
+          >
+            <span>Contact me</span>
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+          <a
+            href={CV_DOWNLOAD_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="m3-state m3-focus inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-secondary-container text-on-secondary-container text-sm font-medium no-underline"
+          >
+            <Download className="w-4 h-4" aria-hidden="true" />
+            <span>Download CV</span>
+          </a>
+        </div>
       </section>
 
       {/* ── BIO & QUOTE ── */}
